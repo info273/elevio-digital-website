@@ -5,7 +5,7 @@ import { Radar, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Responsi
 import { Loader2, Cpu, Terminal, ScanFace } from 'lucide-react';
 
 export const AIAudit: React.FC = () => {
-  const [input, setInput] = useState('');
+  const [input, setInput] = useState('Digital marketing agency helping small businesses grow their online presence through web design and social media management');
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<AuditResult | null>(null);
 

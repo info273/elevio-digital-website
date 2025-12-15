@@ -80,21 +80,21 @@ export const Hero: React.FC = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="flex flex-col sm:flex-row gap-6 w-full sm:w-auto"
+          className="flex flex-col sm:flex-row gap-6 w-full sm:w-auto items-center justify-center"
         >
           <a
             href="#audit"
-            className="group relative px-8 py-4 bg-neon-cyan/10 border border-neon-cyan text-neon-cyan font-display font-bold text-sm uppercase tracking-[0.2em] overflow-hidden hover:text-black transition-colors duration-300"
+            className="group relative px-8 py-4 bg-neon-cyan/10 border border-neon-cyan text-neon-cyan font-display font-bold text-sm uppercase tracking-[0.2em] overflow-hidden hover:text-black transition-colors duration-300 w-full sm:w-auto flex items-center justify-center"
           >
             <span className="relative z-10 flex items-center gap-2">
               Get Free AI Audit <ChevronRight className="w-4 h-4" />
             </span>
             <div className="absolute inset-0 bg-neon-cyan transform translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
           </a>
-          
+
           <a
             href="#services"
-            className="group px-8 py-4 border border-white/10 hover:border-neon-blue bg-black/50 text-gray-300 hover:text-white font-display font-bold text-sm uppercase tracking-[0.2em] transition-all duration-300 backdrop-blur-sm"
+            className="group px-8 py-4 border border-white/10 hover:border-neon-blue bg-black/50 text-gray-300 hover:text-white font-display font-bold text-sm uppercase tracking-[0.2em] transition-all duration-300 backdrop-blur-sm w-full sm:w-auto flex items-center justify-center"
           >
             See Our Services
           </a>
